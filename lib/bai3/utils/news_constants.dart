@@ -1,0 +1,30 @@
+import '../models/news_article.dart';
+
+class AppConstants {
+  static const String appBarTitle = 'News';
+
+  static const List<NewsArticle> articles = [
+    NewsArticle(
+      title: 'Article Title 1: Flutter is awesome!',
+      description:
+          'Learn about cross-platform development with the latest news on Flutter framework updates and community tutorials.',
+      imageUrl:
+          'https://images.unsplash.com/photo-1555099962-4199c345e5dd?w=600&q=80',
+    ),
+    NewsArticle(
+      title: 'Article Title 2: Local Coffee Shop Opens',
+      description:
+          'The cozy new cafe, "The Daily Grind," offers local brews and a relaxing atmosphere for customers.',
+      imageUrl:
+          'https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=600&q=80',
+    ),
+    NewsArticle(
+      title: 'Article Title 3: New Tech Gadgets',
+      description:
+          'Discover the newest smartphones, smartwatches, and innovative devices hitting the market this week.',
+      imageUrl:
+          'https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600&q=80',
+    ),
+  ];
+}
+
